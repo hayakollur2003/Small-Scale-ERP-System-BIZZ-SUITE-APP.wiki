@@ -17,7 +17,7 @@ This documentation is organized into several key sections. Please use the links 
 * ### 🚀 [Project Roadmap](https://github.com/hayakollur2003/Small-Scale-ERP-System-BIZZ-SUITE-APP/wiki/Project-Roadmap)
     *Discover what's next for BizSuite Pro. This section outlines planned features, long-term goals, and the overall vision for the project.*
 
-* ### ❓ [Frequently Asked Questions (FAQ)](https://github.com/your-username/bizsuite-pro/wiki/Frequently-Asked-Questions-(FAQ))
+* ### ❓ [Frequently Asked Questions (FAQ)](https://github.com/hayakollur2003/Small-Scale-ERP-System-BIZZ-SUITE-APP/wiki/Frequently-Asked-Questions-(FAQ))
     *Find answers to common questions about security, deployment, technology choices, and more.*
 
 ---
