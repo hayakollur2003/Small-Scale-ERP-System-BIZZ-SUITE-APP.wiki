@@ -8,7 +8,7 @@ Whether you're looking to understand a specific feature, set up your own instanc
 
 This documentation is organized into several key sections. Please use the links below to navigate to the area that interests you most.
 
-* ### 📖 [User Guide](https://github.com/your-username/bizsuite-pro/wiki/User-Guide)
+* ### 📖 [User Guide](https://github.com/hayakollur2003/Small-Scale-ERP-System-BIZZ-SUITE-APP/wiki/User-Guide)
     *A comprehensive guide for end-users on how to use every feature and module within BizSuite Pro, from creating your first product to generating advanced reports.*
 
 * ### 👨‍💻 [Developer Guide](https://github.com/your-username/bizsuite-pro/wiki/Developer-Guide)
